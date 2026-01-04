@@ -1,0 +1,62 @@
+.flex-row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.flex-col{
+    display: flex;
+    flex-direction: col;
+    justify-content: safe;
+}
+
+#dataEntry{
+    height: 10vh;
+    width: 100vw;
+    flex-direction: row;
+    background-color: lightseagreen;
+    display: flex;
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: 700;
+    justify-content: space-around;
+}
+
+.input{
+    width: 200px;
+    height: 30px;
+}
+
+.button{
+    width: 80px;
+    height: 40px;
+    font-weight: 800;
+    border-radius: 10px;
+}
+
+#btn{
+    align-self: center;
+    margin: 20px;
+}
+
+.section2{
+    background-color: bisque;
+    height: 100vh;
+}
+
+.dashboard{
+    display: flex;
+    justify-content: center;
+    width: 100vw;
+}
+
+#scoreTable,#filterTable{
+    width: 80vw;
+    border-collapse: collapse;
+    margin: 50px;
+}
+
+td,tr{
+    border: 2px solid black;
+}

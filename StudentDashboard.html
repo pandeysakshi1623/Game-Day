@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="StudentDashboard.css">
+    <script src="StudentDashboard.js" defer></script>
+</head>
+<body>
+    <div id="dataEntry">
+        <div class="flex-row">
+        <div>
+
+            <div>
+                <label for="name">Name</label>
+                <input type="text" id="sname" class="input" placeholder="Enter your Name">
+            </div>
+            <br>
+            
+            <div>
+                <label for="score">Score</label>
+                <input type="number" id="score" class="input" placeholder="Enter your Score">
+            </div>
+
+            </div>
+            <button id="btn" class="button">Enter data</button>
+        </div>
+
+        <div class="flex-row">
+            <div>
+                <button id="sortScore" class="button">Sort Score</button>
+            </div>
+
+            <div class="flex-col">
+                <input type="text" id="search" class="input" placeholder="Enter name to be searched">
+                <button id="filterName" class="button">Search Name</button>
+            </div>
+        </div>
+        
+    </div>
+
+    <div class="section2">
+        <div class="dashboard">
+        <table id="scoreTable">
+            <tr id="row1">
+                <td>NAME</td>
+                <td>SCORE</td>
+            </tr>
+        </table>
+
+        <table id="filterTable">
+            <tr>
+                <td>Sr. No.</td>
+                <td>Name</td>
+            </tr>
+            </table>
+        </div>
+
+            
+    </div>
+</body>
+</html>

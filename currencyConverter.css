@@ -1,0 +1,41 @@
+body{
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: bisque;
+}
+
+.labelFont{
+    font-size: larger;
+}
+
+#box{
+    width: 30vw;
+    height: 35vh;
+    background-color: olive ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+
+#fromCountry,#toCountry{
+    width: 20vw;
+    height: 10vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#btn{
+    width: 150px;
+    height: 30px;
+    font-size: larger;
+    border-radius: 30px;
+}
+
+#amt1,#convertedValue,#country1,#country2{
+    height: 20px;
+}
